@@ -1,0 +1,7 @@
+streamlit
+pandas
+requests
+plotly
+vaderSentiment
+matplotlib
+scikit learn
